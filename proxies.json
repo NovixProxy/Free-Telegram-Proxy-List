@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T11:10:56.730361+00:00",
+  "updated_at": "2026-11-30T12:34:06.028009+00:00",
   "proxies": [
     {
       "id": "novix-de-01",
@@ -14,8 +14,8 @@
       "endpoint_status": "online",
       "tls_valid": true,
       "http_status": 200,
-      "latency_ms": 572,
-      "checked_at": "2026-11-30T11:10:54.766451+00:00"
+      "latency_ms": 646,
+      "checked_at": "2026-11-30T12:34:03.939799+00:00"
     },
     {
       "id": "novix-de-02",
@@ -30,8 +30,8 @@
       "endpoint_status": "online",
       "tls_valid": true,
       "http_status": 200,
-      "latency_ms": 703,
-      "checked_at": "2026-11-30T11:10:55.338692+00:00"
+      "latency_ms": 805,
+      "checked_at": "2026-11-30T12:34:04.586091+00:00"
     },
     {
       "id": "novix-de-03",
@@ -47,7 +47,7 @@
       "tls_valid": false,
       "http_status": null,
       "latency_ms": null,
-      "checked_at": "2026-11-30T11:10:56.041912+00:00"
+      "checked_at": "2026-11-30T12:34:05.391462+00:00"
     },
     {
       "id": "novix-de-04",
@@ -62,8 +62,8 @@
       "endpoint_status": "online",
       "tls_valid": true,
       "http_status": 200,
-      "latency_ms": 650,
-      "checked_at": "2026-11-30T11:10:56.079747+00:00"
+      "latency_ms": 603,
+      "checked_at": "2026-11-30T12:34:05.423828+00:00"
     }
   ]
 }
