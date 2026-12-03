@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T15:25:31.878509+00:00",
+  "updated_at": "2026-12-03T17:34:17.242120+00:00",
   "proxies": [
     {
       "id": "novix-de-01",
@@ -14,8 +14,8 @@
       "endpoint_status": "online",
       "tls_valid": true,
       "http_status": 200,
-      "latency_ms": 732,
-      "checked_at": "2026-12-03T15:25:16.648371+00:00"
+      "latency_ms": 591,
+      "checked_at": "2026-12-03T17:34:04.677589+00:00"
     },
     {
       "id": "novix-de-02",
@@ -27,11 +27,11 @@
       "pinned": true,
       "pin_order": 2,
       "connect_url": "https://t.me/webproxy?server=honarnameh.blog&secret=dd22956b07c888da0aeca25c1b7d805263",
-      "endpoint_status": "offline",
-      "tls_valid": false,
-      "http_status": null,
-      "latency_ms": null,
-      "checked_at": "2026-12-03T15:25:17.381112+00:00"
+      "endpoint_status": "online",
+      "tls_valid": true,
+      "http_status": 200,
+      "latency_ms": 1370,
+      "checked_at": "2026-12-03T17:34:05.269095+00:00"
     },
     {
       "id": "novix-de-03",
@@ -47,7 +47,7 @@
       "tls_valid": false,
       "http_status": null,
       "latency_ms": null,
-      "checked_at": "2026-12-03T15:25:29.471313+00:00"
+      "checked_at": "2026-12-03T17:34:06.639487+00:00"
     },
     {
       "id": "novix-de-04",
@@ -62,8 +62,8 @@
       "endpoint_status": "online",
       "tls_valid": true,
       "http_status": 200,
-      "latency_ms": 666,
-      "checked_at": "2026-12-03T15:25:31.212277+00:00"
+      "latency_ms": 592,
+      "checked_at": "2026-12-03T17:34:16.649407+00:00"
     }
   ]
 }
