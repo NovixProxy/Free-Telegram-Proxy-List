@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T06:32:44.948640+00:00",
+  "updated_at": "2026-12-12T08:47:33.136871+00:00",
   "proxies": [
     {
       "id": "novix-de-01",
@@ -14,8 +14,8 @@
       "endpoint_status": "online",
       "tls_valid": true,
       "http_status": 200,
-      "latency_ms": 476,
-      "checked_at": "2026-12-12T06:32:33.642248+00:00"
+      "latency_ms": 506,
+      "checked_at": "2026-12-12T08:47:22.064413+00:00"
     },
     {
       "id": "novix-de-02",
@@ -31,7 +31,7 @@
       "tls_valid": true,
       "http_status": 200,
       "latency_ms": 396,
-      "checked_at": "2026-12-12T06:32:34.118545+00:00"
+      "checked_at": "2026-12-12T08:47:22.571248+00:00"
     },
     {
       "id": "novix-de-03",
@@ -47,7 +47,7 @@
       "tls_valid": false,
       "http_status": null,
       "latency_ms": null,
-      "checked_at": "2026-12-12T06:32:34.515635+00:00"
+      "checked_at": "2026-12-12T08:47:22.967498+00:00"
     },
     {
       "id": "novix-de-04",
@@ -61,9 +61,9 @@
       "connect_url": "https://t.me/webproxy?server=ketabkadeh.shop&secret=dd16ef59d9f5670307d8bf5074a8944e94",
       "endpoint_status": "online",
       "tls_valid": true,
-      "http_status": 200,
-      "latency_ms": 416,
-      "checked_at": "2026-12-12T06:32:44.532083+00:00"
+      "http_status": 521,
+      "latency_ms": 155,
+      "checked_at": "2026-12-12T08:47:32.980832+00:00"
     }
   ]
 }
